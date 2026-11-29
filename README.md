@@ -26,6 +26,12 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/al-DataEngineer/saas-revops-modern-dwh">
+    <img src="./assets/repo-saas-revops.svg" alt="saas-revops-modern-dwh" width="100%" />
+  </a>
+</p>
+
+<p align="center">
   <a href="https://github.com/al-DataEngineer/ecommerce-pricing-intelligence">
     <img src="./assets/repo-ecommerce-pricing.svg" alt="ecommerce-pricing-intelligence" width="100%" />
   </a>
