@@ -67,11 +67,11 @@
   <text x="396" y="289" text-anchor="end" class="stat-val" fill="#fb923c">3</text>
 
   <text x="22" y="322" class="stat-label">Total Contributions</text>
-  <text x="396" y="322" text-anchor="end" class="stat-val" fill="#e6edf3">45</text>
+  <text x="396" y="322" text-anchor="end" class="stat-val" fill="#e6edf3">51</text>
 
   <text x="22" y="355" class="stat-label">Longest Streak</text>
   <text x="396" y="355" text-anchor="end" class="stat-val" fill="#e6edf3">3</text>
 
   <text x="22" y="388" class="stat-label">Contributions (30d)</text>
-  <text x="396" y="388" text-anchor="end" class="stat-val" fill="#67e8f9">33</text>
+  <text x="396" y="388" text-anchor="end" class="stat-val" fill="#67e8f9">39</text>
 </svg>
