@@ -1,0 +1,93 @@
+<svg width="860" height="140" viewBox="0 0 860 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="860" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151d2b"/>
+      <stop offset="100%" stop-color="#0f1520"/>
+    </linearGradient>
+    <linearGradient id="sparkLine" x1="310" y1="70" x2="550" y2="70" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#22c55e"/>
+    </linearGradient>
+    <linearGradient id="sparkFill" x1="0" y1="30" x2="0" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .title {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 14px;
+        font-weight: 700;
+        fill: #e2e8f0;
+      }
+      .label {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 12px;
+        fill: #94a3b8;
+      }
+      .val-orange {
+        font-family: "JetBrains Mono", Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #f97316;
+      }
+      .val-white {
+        font-family: "JetBrains Mono", Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #e2e8f0;
+      }
+      .val-cyan {
+        font-family: "JetBrains Mono", Consolas, monospace;
+        font-size: 12.5px;
+        font-weight: 700;
+        fill: #38bdf8;
+      }
+      .lang-name {
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        font-size: 12px;
+        font-weight: 600;
+        fill: #cbd5e1;
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="858" height="138" rx="12" fill="url(#cardBg)" stroke="#30363d" stroke-width="1.4"/>
+
+  <!-- Left: GitHub Streak Stats -->
+  <text x="22" y="28" class="title">GitHub Streak Stats</text>
+
+  <text x="22" y="54" class="label">🔥 Current Streak</text>
+  <text x="278" y="54" text-anchor="end" class="val-orange">3</text>
+
+  <text x="22" y="76" class="label">Total Contributions</text>
+  <text x="278" y="76" text-anchor="end" class="val-white">51</text>
+
+  <text x="22" y="98" class="label">Longest Streak</text>
+  <text x="278" y="98" text-anchor="end" class="val-white">3</text>
+
+  <text x="22" y="120" class="label">Contributions (30d)</text>
+  <text x="278" y="120" text-anchor="end" class="val-cyan">39</text>
+
+  <!-- Divider 1 -->
+  <line x1="298" y1="20" x2="298" y2="120" stroke="#30363d" stroke-width="1" stroke-opacity="0.7"/>
+
+  <!-- Middle: Glowing Multi-Color Sparkline -->
+  <path d="M318 110 C338 110, 350 96, 368 92 C386 88, 396 42, 414 48 C432 54, 442 86, 462 76 C482 66, 492 50, 512 62 C526 70, 536 30, 550 34 L550 115 L318 115 Z" fill="url(#sparkFill)"/>
+  <path d="M318 110 C338 110, 350 96, 368 92 C386 88, 396 42, 414 48 C432 54, 442 86, 462 76 C482 66, 492 50, 512 62 C526 70, 536 30, 550 34" stroke="url(#sparkLine)" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+  <circle cx="550" cy="34" r="3.5" fill="#22c55e"/>
+
+  <!-- Divider 2 -->
+  <line x1="568" y1="20" x2="568" y2="120" stroke="#30363d" stroke-width="1" stroke-opacity="0.7"/>
+
+  <!-- Right: Top Languages -->
+  <text x="588" y="42" class="lang-name">Jupyter Notebook</text>
+  <text x="836" y="42" text-anchor="end" class="val-orange">72%</text>
+  <rect x="588" y="50" width="248" height="7" rx="3.5" fill="#1e293b"/>
+  <rect x="588" y="50" width="178" height="7" rx="3.5" fill="#f97316"/>
+
+  <text x="588" y="88" class="lang-name">Python</text>
+  <text x="836" y="88" text-anchor="end" class="val-cyan">28%</text>
+  <rect x="588" y="96" width="248" height="7" rx="3.5" fill="#1e293b"/>
+  <rect x="588" y="96" width="70" height="7" rx="3.5" fill="#38bdf8"/>
+</svg>

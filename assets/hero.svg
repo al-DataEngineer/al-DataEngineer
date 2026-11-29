@@ -1,14 +1,19 @@
 <svg width="860" height="205" viewBox="0 0 860 205" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="heroBg" x1="0" y1="0" x2="860" y2="205" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1a2230"/>
-      <stop offset="50%" stop-color="#141a24"/>
-      <stop offset="100%" stop-color="#10151e"/>
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#131c2e"/>
+      <stop offset="100%" stop-color="#0d1320"/>
     </linearGradient>
     <linearGradient id="cyanText" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#5eead4"/>
       <stop offset="50%" stop-color="#67e8f9"/>
       <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="waveGrad1" x1="0" y1="100" x2="860" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#5eead4" stop-opacity="0.45"/>
     </linearGradient>
     <filter id="cyanGlow" x="-20%" y="-40%" width="140%" height="180%">
       <feGaussianBlur stdDeviation="6" result="blur"/>
@@ -26,14 +31,14 @@
       }
       .subtitle {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-        font-size: 14px;
+        font-size: 13.5px;
         font-weight: 600;
         letter-spacing: 1.8px;
         fill: #cbd5e1;
       }
       .terminal {
         font-family: "JetBrains Mono", "Fira Code", Consolas, "Courier New", monospace;
-        font-size: 16px;
+        font-size: 15.5px;
         font-weight: 500;
       }
       .cursor {
@@ -46,11 +51,26 @@
     </style>
   </defs>
 
-  <!-- Card Container -->
-  <rect x="1" y="1" width="858" height="203" rx="14" fill="url(#heroBg)" stroke="#30363d" stroke-width="1.5"/>
+  <!-- Card Container with subtle cyan border -->
+  <rect x="1" y="1" width="858" height="203" rx="14" fill="url(#heroBg)" stroke="#38bdf8" stroke-opacity="0.38" stroke-width="1.5"/>
 
-  <!-- Subtle top highlight -->
-  <line x1="16" y1="1.5" x2="844" y2="1.5" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1"/>
+  <!-- Network / Data Wave Background -->
+  <path d="M10 155 Q120 90 230 140 T440 120 T650 145 T850 95" stroke="url(#waveGrad1)" stroke-width="1.5" fill="none"/>
+  <path d="M10 175 Q140 120 260 160 T490 135 T700 165 T850 125" stroke="url(#waveGrad1)" stroke-width="1" fill="none"/>
+  <path d="M10 130 Q100 170 210 120 T430 150 T640 110 T850 155" stroke="url(#waveGrad1)" stroke-width="1" fill="none"/>
+
+  <!-- Glowing Mesh Dots -->
+  <circle cx="48" cy="138" r="2.2" fill="#38bdf8" opacity="0.65"/>
+  <circle cx="96" cy="112" r="1.8" fill="#5eead4" opacity="0.5"/>
+  <circle cx="142" cy="152" r="2.5" fill="#38bdf8" opacity="0.55"/>
+  <circle cx="195" cy="126" r="1.6" fill="#67e8f9" opacity="0.5"/>
+  <circle cx="670" cy="140" r="2" fill="#38bdf8" opacity="0.55"/>
+  <circle cx="725" cy="118" r="2.4" fill="#5eead4" opacity="0.6"/>
+  <circle cx="780" cy="148" r="1.8" fill="#38bdf8" opacity="0.5"/>
+  <circle cx="818" cy="108" r="2.2" fill="#67e8f9" opacity="0.65"/>
+
+  <!-- Top Glow Line -->
+  <line x1="20" y1="1.5" x2="840" y2="1.5" stroke="#67e8f9" stroke-opacity="0.45" stroke-width="1.2"/>
 
   <!-- Name with Cyan Glow -->
   <text x="430" y="72" text-anchor="middle" class="name" fill="url(#cyanText)" filter="url(#cyanGlow)">AHMAD ALIMIN</text>
@@ -59,7 +79,11 @@
   <text x="430" y="106" text-anchor="middle" class="subtitle">DATA SCIENCE UNDERGRADUATE • AI &amp; ANALYTICS</text>
 
   <!-- Terminal Prompt -->
-  <text x="430" y="154" text-anchor="middle" class="terminal">
-    <tspan fill="#67e8f9">&gt; alimin@data-box</tspan><tspan fill="#8b949e">:~$</tspan><tspan fill="#e6edf3"> whoami</tspan><tspan fill="#67e8f9" class="cursor">_</tspan>
+  <text x="430" y="152" text-anchor="middle" class="terminal">
+    <tspan fill="#38bdf8">&gt; </tspan>
+    <tspan fill="#5eead4">alimin@data-box</tspan>
+    <tspan fill="#94a3b8">:~$ </tspan>
+    <tspan fill="#e2e8f0">whoami</tspan>
+    <tspan fill="#38bdf8" class="cursor">_</tspan>
   </text>
 </svg>

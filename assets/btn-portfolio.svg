@@ -1,23 +1,22 @@
-<svg width="160" height="38" viewBox="0 0 160 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="165" height="40" viewBox="0 0 165 40" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="btnBg" x1="0" y1="0" x2="0" y2="38" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#1e2634"/>
-      <stop offset="100%" stop-color="#151b24"/>
+    <linearGradient id="btnBg" x1="0" y1="0" x2="0" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#192538"/>
+      <stop offset="100%" stop-color="#111827"/>
     </linearGradient>
     <style>
       .label {
         font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         font-size: 12px;
-        font-weight: 600;
+        font-weight: 700;
         letter-spacing: 1px;
-        fill: #e6edf3;
+        fill: #e2e8f0;
       }
     </style>
   </defs>
-  <rect x="1" y="1" width="158" height="36" rx="18" fill="url(#btnBg)" stroke="#30363d" stroke-width="1.2"/>
-  <!-- Portfolio Globe/Spark Icon -->
-  <circle cx="32" cy="19" r="7" stroke="#f97316" stroke-width="1.5" fill="none"/>
-  <ellipse cx="32" cy="19" rx="3.2" ry="7" stroke="#67e8f9" stroke-width="1.2" fill="none"/>
-  <line x1="25" y1="19" x2="39" y2="19" stroke="#67e8f9" stroke-width="1.2"/>
-  <text x="47" y="23" class="label">PORTFOLIO</text>
+  <rect x="2" y="2" width="161" height="36" rx="18" fill="url(#btnBg)" stroke="#5eead4" stroke-opacity="0.75" stroke-width="1.5"/>
+  <circle cx="35" cy="20" r="7" stroke="#5eead4" stroke-width="1.3" fill="none"/>
+  <ellipse cx="35" cy="20" rx="3.2" ry="7" stroke="#5eead4" stroke-width="1.1" fill="none"/>
+  <line x1="28" y1="20" x2="42" y2="20" stroke="#5eead4" stroke-width="1.1"/>
+  <text x="50" y="24" class="label">PORTFOLIO</text>
 </svg>
